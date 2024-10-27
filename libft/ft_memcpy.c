@@ -6,7 +6,7 @@
 /*   By: machaq <machaq@student.1337.ma>            +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2024/10/23 11:13:02 by machaq            #+#    #+#             */
-/*   Updated: 2024/10/27 15:43:39 by machaq           ###   ########.fr       */
+/*   Updated: 2024/10/27 15:44:04 by machaq           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -23,7 +23,7 @@ void	*ft_memcpy(void *dst, const void *src, size_t n)
 	dst_tmp = (char *)dst;
 	src_tmp = (const char *)src;
 	i = 0;
-	while (i < n )
+	while (i < n)
 	{
 		dst_tmp[i] = src_tmp[i];
 		i++;
