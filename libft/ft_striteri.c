@@ -6,7 +6,7 @@
 /*   By: machaq <machaq@student.42.fr>              +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2024/11/02 18:29:54 by machaq            #+#    #+#             */
-/*   Updated: 2024/11/02 18:32:34 by machaq           ###   ########.fr       */
+/*   Updated: 2024/11/02 18:35:26 by machaq           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -14,10 +14,10 @@
 
 void	ft_striteri(char *s, void (*f)(unsigned int, char *))
 {
-	unsigned int i;
+	unsigned int	i;
 
 	i = 0;
-	while (s)
+	while (s[i])
 	{
 		(*f)(i, &s[i]);
 		i++;
