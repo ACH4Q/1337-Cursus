@@ -6,11 +6,13 @@
 /*   By: machaq <machaq@1337.student.ma>            +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2024/11/30 05:59:16 by machaq            #+#    #+#             */
-/*   Updated: 2024/11/30 06:05:20 by machaq           ###   ########.fr       */
+/*   Updated: 2024/11/30 06:07:04 by machaq           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
+#include "ft_printf.h"
+
 int ft_printf(const char *s, ...)
 {
-    
+    va_list 
 }
