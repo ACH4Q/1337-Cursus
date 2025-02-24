@@ -3,41 +3,79 @@
 /*                                                        :::      ::::::::   */
 /*   push_swap.c                                        :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: machaq <machaq@1337.student.ma>            +#+  +:+       +#+        */
+/*   By: mhaddou <mhaddou@student.1337.ma>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
-/*   Created: 2025/02/03 15:09:01 by machaq            #+#    #+#             */
-/*   Updated: 2025/02/03 15:09:04 by machaq           ###   ########.fr       */
+/*   Created: 2025/01/29 18:14:33 by mhaddou           #+#    #+#             */
+/*   Updated: 2025/02/03 16:33:15 by mhaddou          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "push_swap.h"
 
-int main(int argc, char **argv)
+int	dup_checker(int *arr, int len_arr)
 {
-    t_node *stack_a = NULL;
-    t_node *stack_b = NULL;
-    int size = argc - 1;
+	int (index), (jndex);
+	jndex = 0;
+	index = 0;
+	while (index < len_arr)
+	{
+		jndex = index + 1;
+		while (jndex < len_arr)
+		{
+			if (arr[index] == arr[jndex++])
+				return (write(2, "Error\n", 6), 1);
+		}
+		index++;
+	}
+	return (put_on_sa(arr, len_arr), 0);
+}
 
-    if (argc < 2)
-        return (0);
-    
-    stack_a = init_stack(argc, argv);
-    
-    if (!stack_a || is_sorted(stack_a))
-    {
-        free_stack(&stack_a);
-        return (0);
-    }
+int	spt_to_arr(char ***str, int ac, int str_num)
+{
+	long	val;
 
-    if (size == 2)
-        swap(&stack_a, 'a');
-    else if (size == 3)
-        sort_three(&stack_a);
-    else if (size <= 5)
-        small_sort(&stack_a, &stack_b, size);
-    else
-        radix_sort(&stack_a, &stack_b, size);
+	val = 0;
+	int (i), (*arr), (len_arr), (ac_i);
+	(1) && (i = 0), (len_arr = 0), (ac_i = 0);
+	arr = malloc(sizeof(int) * (str_num));
+	if (!arr)
+		return (1);
+	while (ac_i < ac - 1)
+	{
+		i = 0;
+		while (str[ac_i][i] != NULL)
+		{
+			val = ft_atoi(str[ac_i][i++]);
+			if (val > INT_MAX || val < INT_MIN)
+				return (write(2, "Error\n", 6), free(arr), 1);
+			arr[len_arr++] = val;
+		}
+		ac_i++;
+	}
+	dup_checker(arr, len_arr);
+	return (free(arr), arr = NULL, 1);
+}
 
-    free_stack(&stack_a);
-    return (0);
+int	main(int ac, char **av)
+{
+	int		i;
+	char	***str;
+
+	int (str_num), (i_i);
+	(1) && (i_i = 0), (i = 1), (str_num = 0);
+	if (ac == 1)
+		return (1);
+	while (i < ac)
+	{
+		if (ft_atoi_checker(av[i], &str_num))
+			return (write(2, "Error\n", 6), 1);
+		i++;
+	}
+	str = malloc((i = 1, sizeof(char **) * ac));
+	if (!str)
+		return (1);
+	while (i < ac)
+		str[i_i++] = ft_split(av[i++], ' ');
+	spt_to_arr(str, ac, str_num);
+	return (ft_free_sp(str, ac), 0);
 }
