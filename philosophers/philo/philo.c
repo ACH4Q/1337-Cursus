@@ -6,12 +6,11 @@
 /*   By: machaq <machaq@1337.student.ma>            +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/03/19 19:40:08 by machaq            #+#    #+#             */
-/*   Updated: 2025/03/19 19:40:12 by machaq           ###   ########.fr       */
+/*   Updated: 2025/05/31 09:05:45 by machaq           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
-
-#include "header.h"
+#include "philo.h"
 
 int	main(int ac, char **av)
 {

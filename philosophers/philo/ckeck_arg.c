@@ -6,12 +6,11 @@
 /*   By: machaq <machaq@1337.student.ma>            +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/03/19 19:39:45 by machaq            #+#    #+#             */
-/*   Updated: 2025/03/19 19:39:47 by machaq           ###   ########.fr       */
+/*   Updated: 2025/05/31 09:05:23 by machaq           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
-
-#include "header.h"
+#include "philo.h"
 
 int	not_number(char *s)
 {

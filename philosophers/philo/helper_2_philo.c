@@ -6,11 +6,11 @@
 /*   By: machaq <machaq@1337.student.ma>            +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/03/19 19:39:54 by machaq            #+#    #+#             */
-/*   Updated: 2025/03/19 21:37:51 by machaq           ###   ########.fr       */
+/*   Updated: 2025/05/31 09:05:35 by machaq           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
-#include "header.h"
+#include "philo.h"
 
 void	mutex_init(t_mutex *ptr)
 {

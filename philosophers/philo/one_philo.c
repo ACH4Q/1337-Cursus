@@ -6,13 +6,13 @@
 /*   By: machaq <machaq@1337.student.ma>            +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/03/19 19:40:05 by machaq            #+#    #+#             */
-/*   Updated: 2025/03/19 19:40:07 by machaq           ###   ########.fr       */
+/*   Updated: 2025/05/31 09:05:40 by machaq           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
-#include "header.h"
+#include "philo.h"
 
-void	creat_one_philo(char **av)
+void	create_one_philo(char **av)
 {
 	long	start;
 

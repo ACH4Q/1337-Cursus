@@ -1,19 +1,18 @@
 /* ************************************************************************** */
 /*                                                                            */
 /*                                                        :::      ::::::::   */
-/*   creat_philo.c                                      :+:      :+:    :+:   */
+/*   create_the_philo.c                                 :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
 /*   By: machaq <machaq@1337.student.ma>            +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/03/19 19:39:48 by machaq            #+#    #+#             */
-/*   Updated: 2025/03/19 19:39:49 by machaq           ###   ########.fr       */
+/*   Updated: 2025/05/31 09:05:26 by machaq           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
+#include "philo.h"
 
-#include "header.h"
-
-t_fork	*creat_fork(int i)
+t_fork	*create_fork(int i)
 {
 	t_fork	*fork;
 
@@ -23,18 +22,18 @@ t_fork	*creat_fork(int i)
 	return (fork);
 }
 
-void	creat_fork_list(t_box *thread)
+void	create_fork_list(t_box *thread)
 {
 	t_fork	*fork;
 	int		i;
 
 	i = 1;
-	fork = creat_fork(i);
+	fork = create_fork(i);
 	thread->fork = fork;
 	while (i < thread->number_of_philo)
 	{
 		i++;
-		fork->next = creat_fork(i);
+		fork->next = create_fork(i);
 		fork = fork->next;
 	}
 	fork->next = thread->fork;
@@ -50,7 +49,7 @@ void	init_philo(t_box *thread, char **av)
 		thread->number_looping = ft_atoi(av[5]);
 	else
 		thread->number_looping = -1;
-	creat_fork_list(thread);
+	create_fork_list(thread);
 	mutex_init(&(thread->write));
 	mutex_init(&(thread->check_stop));
 	mutex_init(&(thread->mutex_die));
@@ -60,7 +59,7 @@ void	init_philo(t_box *thread, char **av)
 	thread->someone_die = 0;
 }
 
-void	creat_philo(char **av)
+void	create_philo(char **av)
 {
 	t_box	box;
 	t_philo	*thread;

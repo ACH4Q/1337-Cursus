@@ -6,12 +6,11 @@
 /*   By: machaq <machaq@1337.student.ma>            +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/03/19 19:39:59 by machaq            #+#    #+#             */
-/*   Updated: 2025/03/19 19:40:01 by machaq           ###   ########.fr       */
+/*   Updated: 2025/05/31 09:05:29 by machaq           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
-
-#include "header.h"
+#include "philo.h"
 
 void	take_fork_(t_philo *tph)
 {
