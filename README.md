@@ -1,52 +1,38 @@
-# 1337 Curriculum Projects
+        # 1337-Cursus
 
-Welcome to my 1337 Curriculum Projects repository! This repository is a collection of my projects and exercises completed as part of the 1337 school curriculum. Over the next two years, I will be updating this repository with various coding challenges, libraries, and applications that demonstrate my growth and development in software engineering.
+        1337 curriculum project archive
 
-## About the 1337 Curriculum
+        **Author:** Achaq Mohammed Amine ([@ACH4Q](https://github.com/ACH4Q))  
+        **Program / context:** 1337 / 42-style curriculum  
+        **Default branch:** `main`
 
-The 1337 curriculum is part of the internationally recognized **42 Network**, known for its innovative, project-based approach to learning. This rigorous program emphasizes self-study, peer collaboration, and real-world problem-solving skills, covering topics such as low-level programming, algorithms, system administration, and more.
+        ## Overview
 
-## Projects Overview
+        This repository contains coursework and practice code published for learning and portfolio purposes. It is part of Achaq Mohammed Amine's public GitHub history covering software engineering, systems, and security-related projects.
 
-This repository will feature various projects as I progress through the curriculum. Below are the main areas of focus, with examples of the types of projects I plan to include.
+        ## Repository layout
 
-### Completed Projects
+        - `Born2beroot/`
+- `README.md`
+- `fractol/`
+- `ft_printf/`
+- `get_next_line/`
+- `libft/`
+- `minitalk/`
+- `philosophers/`
+- `push_swap/`
 
-- **Libft**: Implementation of a custom C library that mimics standard C functions, focusing on understanding pointers, memory allocation, and structuring reusable code.
-- **Linked Lists**: Developing custom implementations of linked lists and exploring their applications.
+## Build / run
 
-### Upcoming Projects
+See source files and any Makefiles in project subfolders.
 
-- **Get Next Line**: A function that reads a single line from a file descriptor, providing an essential utility for file handling in C.
-- **printf**: A custom version of the `printf` function, handling different types of output formatting, an exercise in function management and modular coding.
-- **ft_ls**: Recreation of the Unix `ls` command, building familiarity with system calls, directory handling, and recursion.
+> Exact targets depend on each exercise folder. Prefer the nearest `Makefile` or subject PDF when available.
 
-### Additional Topics
+        ## Notes
 
-As I advance, I will also cover areas such as:
+        - Some directories are standalone exercises; open the folder you care about first.
+        - Commit history may include early student work — the README is the current professional entry point.
 
-- **Data Structures**: Implementing stacks, queues, trees, and hash tables.
-- **Algorithms**: Learning sorting, searching, and optimization algorithms, and applying them to solve complex problems.
-- **Networking and System Programming**: Working with sockets, multi-threading, and inter-process communication.
-- **Shell**: Developing a basic shell interpreter, understanding command parsing, process management, and execution.
+        ## License
 
-## Project Structure
-
-Each project will contain:
-
-- **Source Code**: The main code files for each project.
-- **Makefile**: For compiling and building the project, where applicable.
-- **README**: A detailed description of the project, its purpose, and how it works.
-- **Tests**: Any test cases used to verify functionality and performance.
-
-## Why This Repository?
-
-Documenting my projects in this repository allows me to:
-
-1. Track my progress and growth throughout the 1337 curriculum.
-2. Share my code and solutions with peers and others in the open-source community.
-3. Gain valuable feedback to refine my skills and approach.
-
-## How to Use This Repository
-
-Feel free to browse through the projects, read the descriptions, and explore the code. Feedback, suggestions, and collaboration requests are always welcome
+        Educational / portfolio use unless a LICENSE file is present in the repository.
